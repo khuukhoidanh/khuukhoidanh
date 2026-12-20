@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:7C3AED,100:06B6D4&height=190&section=header&text=Hi%2C%20I%27m%20Danh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%26%20UI-Minded%20Builder&descAlignY=58&descSize=17" alt="Danh — Frontend Developer and UI-Minded Builder" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:7C3AED,100:06B6D4&height=190&section=header&text=Hi%2C%20I%27m%20Danh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%26amp%3B%20UI-Minded%20Builder&descAlignY=58&descSize=17" alt="Danh — Frontend Developer and UI-Minded Builder" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Multimedia+Design+student+in+Taiwan+%F0%9F%8E%93;Crafting+clean+interfaces+%E2%9C%A8;Building+AI-powered+products+%F0%9F%A4%96;Vibe+coding+%40+Althea+Room+%F0%9F%9A%80)](https://github.com/khuukhoidanh)
 
