@@ -53,6 +53,11 @@ Outside school, I work as a **developer / vibe coder** at **[Althea Room](https:
 - ⚙️ Backend systems that make interfaces feel effortless
 - 🎯 Better ways to turn ideas into polished products
 
+## 🐍 Contribution Snake
+<div align="center">
+  <img src="https://raw.githubusercontent.com/khuukhoidanh/khuukhoidanh/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+</div>
+
 ---
 
 <div align="center">
@@ -62,10 +67,3 @@ Outside school, I work as a **developer / vibe coder** at **[Althea Room](https:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:7C3AED,100:111827&height=110&section=footer&animation=fadeIn" alt="" width="100%" />
 
 </div>
-
-<!--
-Contribution snake (enable after adding .github/workflows/snake.yml and running it once):
-<div align="center">
-  <img src="https://raw.githubusercontent.com/khuukhoidanh/khuukhoidanh/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</div>
--->
