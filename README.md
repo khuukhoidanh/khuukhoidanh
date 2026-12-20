@@ -46,14 +46,6 @@ Outside school, I work as a **developer / vibe coder** at **[Althea Room](https:
 
 </div>
 
-## ⭐ Featured work
-
-| 🚀 Project | 📝 What it is |
-| --- | --- |
-| 🌐 [Portfolio](https://khuukhoidanh.is-a.dev/) | My personal corner on the web — development, design, and experiments |
-| ✨ [Miyo](https://github.com/khuukhoidanh/miyo) | A web project built and iterated in public |
-| 🤖 [AI Coworker Website](https://github.com/khuukhoidanh/ai) | A website created for coworkers and everyday workflows |
-
 ## 🔍 Currently exploring
 
 - 🧠 AI-powered product design and development workflows
